@@ -1,0 +1,10 @@
+let ism = prompt(`menga ismingni yoz`)
+let ism1 = document.querySelector('.h1')
+ism1.textContent = ism
+ism1.style.color = 'yellow' 
+ism1.style.margin = '140px'
+let body = document.querySelector('.body')
+body.style.background = 'blue'
+let ota = document.querySelector('.ota')
+ota.style.display = 'flex'
+ota.style.justifyContent = 'center'
